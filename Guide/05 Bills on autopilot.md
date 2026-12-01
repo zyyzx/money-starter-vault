@@ -12,7 +12,7 @@ Late fees and credit card interest are the most avoidable costs there are. If ev
 
 ### A. Find every bill
 
-1. **Go through the last three months** of statements for your hub account, your old bank account and each card. Write down everything that repeats: rent, utilities, phone, internet, insurance, subscriptions, memberships, loan payments.
+1. **Go through the last three months** of statements for your hub account, your old bank account and each card. Write down everything that repeats: rent, utilities, phone, internet, insurance, subscriptions, memberships, loan payments. Simplifi lists the repeating bills it has found, which is a good start. Check it against the statements.
 2. **Look for yearly ones too.** Insurance, software and memberships often bill once a year and are easy to miss.
 3. **Make a Bill note for each.** Fill in `amount`, `cadence`, `due_day`, `paid_from` and whether `autopay` is on.
 
@@ -38,8 +38,8 @@ Late fees and credit card interest are the most avoidable costs there are. If ev
 
 ### E. Your first spending summary
 
-14. **Get three months of transactions.** In Full View, the **Spending** tab lists them and has a **Download transactions** button. Or download them from each bank and card.
-15. **Cross out what is not spending.** A payment from your bank account to your own credit card is not spending. The purchases on the card are. Count one or the other, never both. Also leave out transfers between your own accounts and money moved into investments. Full View's own "spent" total does not always do this, so don't rely on it.
+14. **Get three months of transactions.** In Simplifi, open **Transactions**, then **More**, then **Export to CSV**. Without Simplifi, download them from each bank and card.
+15. **Cross out what is not spending.** A payment from your bank account to your own credit card is not spending. The purchases on the card are. Count one or the other, never both. Also leave out transfers between your own accounts and money moved into investments. Simplifi marks most of these as transfers for you. Check the ones it missed. Full View's "spent" total does not do this, so don't rely on it.
 16. **Sort the rest into three groups** and fill in a note from the Spending Review template:
     - **Fixed:** bills you must pay, including loan payments.
     - **Flexible:** food, transport, shopping, fun.
@@ -94,4 +94,5 @@ You do:
 
 - CFPB, [What is a credit card interest rate? What does APR mean?](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-fixed-apr-and-a-variable-apr-en-44/)
 - Bogleheads wiki, [investment philosophy](https://www.bogleheads.org/wiki/Bogleheads%C2%AE_investment_philosophy), on living below your means.
-- Full View screens as seen on 2026-12-01.
+- Quicken Simplifi help, [How do transfers work?](https://support.simplifi.quicken.com/en/articles/3352152-how-do-transfers-work)
+- Simplifi and Full View screens as seen on 2026-12-01.

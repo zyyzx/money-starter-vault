@@ -17,7 +17,12 @@ autopay:
 paid_from:
 two_step:
 beneficiary_set:
-in_full_view:
+linked:
+bonus_amount:
+bonus_needs:
+bonus_by:
+bonus_received:
+keep_open_until:
 unconfirmed:
   - institution
   - kind

@@ -6,7 +6,7 @@ Your front page. Everything below fills in as you work through the [[Start Here|
 
 | Thing | Where it lives |
 |---|---|
-| Balances, transactions, net worth right now | Fidelity Full View (or each bank's own site) |
+| Balances, transactions, net worth right now | Simplifi or Fidelity Full View (or each bank's own site) |
 | Facts about each account: what it is for, its interest rate, whether autopay is on | A note in `My Money/Accounts` |
 | Bills and subscriptions | A note in `My Money/Bills` |
 | What you are saving toward | A note in `My Money/Goals` |
@@ -43,9 +43,13 @@ Notes with something still to find out:
 
 ![[Money.base#Policies by renewal]]
 
-Accounts you have not linked in Full View yet:
+Bank bonuses you are working on:
 
-![[Money.base#Not yet in Full View]]
+![[Money.base#Bonuses in progress]]
+
+Accounts you have not linked in Simplifi or Full View yet:
+
+![[Money.base#Not yet linked]]
 
 ## Net worth
 
@@ -72,4 +76,4 @@ Accounts you have not linked in Full View yet:
 | `goal_status` | `active`, `reached`, `paused` |
 | `kind` (policy) | `health`, `renters`, `home`, `auto`, `life`, `disability`, `umbrella`, `other` |
 | `policy_status` | `active`, `ended` |
-| `two_step`, `beneficiary_set`, `in_full_view` | ticked or not ticked |
+| `two_step`, `beneficiary_set`, `linked`, `bonus_received` | ticked or not ticked |

@@ -13,7 +13,7 @@ You have finished the guide. Bills pay themselves, expensive debt is being clear
 - [ ] **Pay extra on medium-interest debt,** the loans at roughly 6% to 9%.
 - [ ] **Tidy up old workplace plans.** A plan left at a past employer can usually be moved into your current plan or into an IRA without tax, by a process called a rollover. Ask the provider you are moving *to* for help, and choose a "direct" rollover so the money never passes through your hands.
 - [ ] **Invest beyond retirement accounts.** A regular brokerage account has no special tax treatment and no limits. The same simple funds work there.
-- [ ] **Work through the checklists** you have not done: [[Credit]], [[Insurance]], [[Taxes]], [[Just in case]], [[Big goals]].
+- [ ] **Work through the checklists** you have not done: [[Credit]], [[Insurance]], [[Taxes]], [[Just in case]], [[Big goals]], [[Bank bonuses]].
 
 ## Things you can safely ignore
 

@@ -14,7 +14,7 @@ due_day: 14
 autopay: minimum
 paid_from: "[[Example - Maple Bank Checking 4410]]"
 two_step: true
-in_full_view: true
+linked: true
 unconfirmed: []
 ---
 # Example - Maple Bank Rewards Card 7718

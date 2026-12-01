@@ -14,7 +14,7 @@ due_day: 5
 autopay: full
 paid_from: "[[Example - Fidelity Cash Management 2207]]"
 two_step:
-in_full_view: false
+linked: false
 unconfirmed:
   - two_step
 ---

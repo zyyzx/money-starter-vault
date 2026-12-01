@@ -9,7 +9,7 @@ purpose: Roth IRA. A set amount moves in automatically each month.
 monthly_fee: 0
 two_step: true
 beneficiary_set: true
-in_full_view: true
+linked: true
 unconfirmed: []
 ---
 # Example - Fidelity Roth IRA 8846

@@ -19,8 +19,16 @@ properties:
     displayName: Last 4
   apr:
     displayName: Interest rate %
-  in_full_view:
-    displayName: In Full View
+  linked:
+    displayName: Linked in app
+  bonus_amount:
+    displayName: Bonus
+  bonus_needs:
+    displayName: What it asks for
+  bonus_by:
+    displayName: Do it by
+  keep_open_until:
+    displayName: Keep open until
   beneficiary_set:
     displayName: Beneficiary named
   two_step:
@@ -44,7 +52,7 @@ views:
       - autopay
       - two_step
       - beneficiary_set
-      - in_full_view
+      - linked
     sort:
       - property: kind
         direction: ASC
@@ -96,20 +104,40 @@ views:
       - property: due_day
         direction: ASC
   - type: table
-    name: Not yet in Full View
+    name: Not yet linked
     filters:
       and:
         - type == "account"
         - account_status != "closed"
-        - in_full_view != true
+        - linked != true
     order:
       - file.name
       - institution
       - kind
-      - in_full_view
+      - linked
     sort:
       - property: file.name
         direction: ASC
+  - type: table
+    name: Bonuses in progress
+    filters:
+      and:
+        - type == "account"
+        - account_status != "closed"
+        - bonus_amount > 0
+        - bonus_received != true
+    order:
+      - file.name
+      - institution
+      - bonus_amount
+      - bonus_needs
+      - bonus_by
+      - keep_open_until
+    sort:
+      - property: bonus_by
+        direction: ASC
+    summaries:
+      bonus_amount: Sum
   - type: table
     name: Bills by due day
     filters:

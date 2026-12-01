@@ -8,7 +8,7 @@ account_status: open
 purpose: 401(k) at work. Contributing enough to get the full employer match.
 two_step:
 beneficiary_set:
-in_full_view: false
+linked: false
 unconfirmed:
   - two_step
   - beneficiary_set

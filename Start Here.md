@@ -19,7 +19,7 @@ The order follows the Bogleheads, a community of ordinary investors whose approa
 1. [[01 Set up Claude]]. Skip if you are going by hand.
 2. [[02 Lock it down]]. Passwords, two-step sign-in and a credit freeze, before anything else.
 3. [[03 Know where you stand]]. List every account and debt.
-4. [[04 Fidelity hub and Full View]]. One account for everything to flow through, and one screen that shows it all.
+4. [[04 Fidelity hub and Simplifi]]. One account for everything to flow through, and one screen that shows it all.
 
 **Build the base**
 
@@ -37,7 +37,7 @@ The order follows the Bogleheads, a community of ordinary investors whose approa
 
 11. [[11 The monthly check]]. Fifteen minutes a month.
 
-**One-page checklists**, for when you get to them: [[Credit]], [[Insurance]], [[Taxes]], [[Just in case]], [[Big goals]], [[Where to go next]].
+**One-page checklists**, for when you get to them: [[Credit]], [[Insurance]], [[Taxes]], [[Just in case]], [[Big goals]], [[Bank bonuses]], [[Where to go next]].
 
 **Reference**: [[Glossary]], [[Numbers that change every year]].
 

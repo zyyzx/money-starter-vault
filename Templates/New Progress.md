@@ -11,7 +11,7 @@ Claude keeps this note up to date. You can edit it too.
 | 01 | Set up Claude | not started | | |
 | 02 | Lock it down | not started | | |
 | 03 | Know where you stand | not started | | |
-| 04 | Fidelity hub and Full View | not started | | |
+| 04 | Fidelity hub and Simplifi | not started | | |
 | 05 | Bills on autopilot | not started | | |
 | 06 | Emergency fund | not started | | |
 | 07 | High-interest debt | not started | | |

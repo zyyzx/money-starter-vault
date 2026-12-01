@@ -27,7 +27,7 @@ For the person helping a friend or relative through the first sitting, usually o
 | 0:00 | [[01 Set up Claude]] | Claude account and plan, desktop app, Obsidian, the `Money` folder in iCloud Drive or OneDrive, the browser extension if they want it. Read the two cautions aloud together. | The wrong folder open in Claude. On Windows, the app may ask to install Git. |
 | 0:30 | [[02 Lock it down]] | Password manager with master password on paper. Two-step sign-in on email. Start the credit freezes. | This is slow, and it is all theirs to type. If time is short, do email and one bureau now and leave the rest as homework. |
 | 0:55 | [[03 Know where you stand]] | The account list, and notes for the two or three accounts that matter most. First net worth line if possible. | Forgotten accounts. Don't let a negative number end the call on a low note. |
-| 1:20 | [[04 Fidelity hub and Full View]] | Explain what the hub is. Start the account application if they are ready, or leave it for their next sitting. | They type the application and submit it. |
+| 1:20 | [[04 Fidelity hub and Simplifi]] | Explain what the hub is. Start the account application if they are ready, or leave it for their next sitting. | They type the application and submit it. |
 | 1:25 | Wrap up | Ask Claude to update `Progress`. Agree what they will do alone, and a date to check in. | |
 
 ## After the call

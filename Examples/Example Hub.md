@@ -32,9 +32,13 @@ Notes with something still to find out:
 
 ![[Examples.base#Policies by renewal]]
 
-Accounts not linked in Full View yet:
+Bank bonuses being worked on:
 
-![[Examples.base#Not yet in Full View]]
+![[Examples.base#Bonuses in progress]]
+
+Accounts not linked in Simplifi or Full View yet:
+
+![[Examples.base#Not yet linked]]
 
 ## Net worth
 

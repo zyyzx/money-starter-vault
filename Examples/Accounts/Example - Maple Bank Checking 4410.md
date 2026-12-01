@@ -10,7 +10,7 @@ monthly_fee: 12
 fee_waiver: Waived with a 1,500 minimum balance
 two_step: true
 beneficiary_set: false
-in_full_view: true
+linked: true
 unconfirmed: []
 ---
 # Example - Maple Bank Checking 4410

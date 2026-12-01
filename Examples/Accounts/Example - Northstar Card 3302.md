@@ -13,7 +13,7 @@ due_day: 20
 autopay: full
 paid_from: "[[Example - Fidelity Cash Management 2207]]"
 two_step: true
-in_full_view: true
+linked: true
 unconfirmed: []
 ---
 # Example - Northstar Card 3302

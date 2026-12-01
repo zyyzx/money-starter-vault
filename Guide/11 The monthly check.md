@@ -15,14 +15,14 @@ Everything you set up runs by itself. The monthly check is fifteen minutes to co
 1. **Open [[Money Hub]].** Look at "Needs attention". If a note has something still to find out, find one of them today.
 2. **Check that autopay ran.** Sign in to each card and loan. Last month's payment should show as paid in full and on time. If a card shows interest charged, something is off. Fix the autopay setting.
 3. **Skim each statement for charges you don't recognize.** Two minutes per card. Report anything wrong to the card company straight away.
-4. **Write your net worth line.** Read what you own and what you owe from Fidelity Full View, or add them up from each site. Add one line to your [[Net Worth Log]].
+4. **Write your net worth line.** Read what you own and what you owe from Simplifi or Full View, or add them up from each site. Add one line to your [[Net Worth Log]].
 5. **Update your goals.** Change `saved` in each goal note. For a debt you are paying off, also update `balance` and `as_of` in its account note.
 6. **Check the automatic transfers.** The emergency fund transfer and the IRA investment should each appear once. In the IRA, confirm the money was used to buy your fund and is not sitting in cash.
 7. **Look at "Subscriptions to review".** Cancel one, or change it back to `keep`.
 
 ### Every three months (add 20 minutes)
 
-8. **Do a spending review.** Download the last three months of transactions from your hub account and your cards. Sort them into three groups: fixed bills, flexible spending, and money that went to goals. Write the result in a new note from the Spending Review template. Pick one change for the next three months. One is enough.
+8. **Do a spending review.** Export the last three months of transactions from Simplifi, or download them from your hub account and your cards. Sort them into three groups: fixed bills, flexible spending, and money that went to goals. Write the result in a new note from the Spending Review template. Pick one change for the next three months. One is enough.
 
 ### Once a year (add 30 minutes)
 

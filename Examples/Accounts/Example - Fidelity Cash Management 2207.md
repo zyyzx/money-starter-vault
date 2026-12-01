@@ -9,7 +9,7 @@ purpose: The hub. Pay arrives here and every bill is paid from here.
 monthly_fee: 0
 two_step: true
 beneficiary_set: true
-in_full_view: true
+linked: true
 unconfirmed: []
 ---
 # Example - Fidelity Cash Management 2207

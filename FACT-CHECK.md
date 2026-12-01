@@ -22,7 +22,11 @@ Last full pass: 2026-12-01.
 - **Chapter 01:** the download addresses (claude.ai/download, obsidian.md) and the names of the controls in the Code tab. Confirm on screen in the dry run.
 - **Chapter 02:** "a freeze does not affect your existing cards or your credit score". Confirm the sentence on the FTC freeze page. Also confirm the authenticator apps named.
 - **The six checklists** (Credit, Insurance, Taxes, Just in case, Big goals, Where to go next) are written as general principles and have not been checked line by line. Items to source: IdentityTheft.gov, the IRS Tax Withholding Estimator, "filing late costs more than paying late", how long to keep returns, direct rollovers, 529 plans, and the five-year rule of thumb for stocks.
-- **Chapters 04 and 05** are first drafts, written before any outside account was linked in the trial. See the trial list below.
+- **Chapter 04, Simplifi price.** Quicken's page showed $3.99 a month, billed yearly, for the first year on orders by 8 December 2026, next to $6.99. It named no refund period or free trial. Re-check the price after that date and before going public.
+- **Chapter 04, cash back.** Rakuten's Quicken page showed $15, not paid on renewals, and did not name Simplifi. Unconfirmed: that a Simplifi sign-up earns it, and that it stacks with the first-year price. Confirm with one real sign-up in the pilot.
+- **Chapter 04, Simplifi screens.** The sign-up and add-account steps are written in general terms. Only an account already in use was seen. Replace with the exact steps from the dry run, and confirm two-step sign-in is offered.
+- **Chapter 04, Simplifi transfers.** The help page says account-to-account transfers need a membership created before 1 January 2026 and are web only. Re-check. If it opens to new members, the chapter still tells readers to start transfers themselves.
+- **Bank bonuses page.** Written as general principles, like the other checklists. To source: that a transfer often does not count as a direct deposit, that most offers exclude recent customers, that most banks do not check credit for a deposit account, and the tax treatment. Publication 550 was read through a summary only. Read the "Gift for opening account" and "Interest not reported on Form 1099-INT" passages directly and confirm they cover cash bonuses.
 - **Chapter 04:** how to deposit paper cash into a Cash Management Account, and the exact wording of the two core position choices on the application.
 - **Chapter 05:** "most card and loan companies will move your due date if you ask" is general experience, not sourced.
 
@@ -31,7 +35,21 @@ Last full pass: 2026-12-01.
 - Add a `LICENSE` file (CC BY 4.0 proposed) and a license line in the README.
 - Confirm the repository address in chapter 01 matches the public repository.
 
+## Seen in Simplifi
+
+Seen on screen 2026-12-01, in an account that had been in use and tidied for some weeks, so this is not a first-day test:
+
+- The same two banks' cards all sat under Credit.
+- Payments to the person's own cards were filed as "Credit Card Payment" or as a transfer to the card, and marked as left out of spending.
+- Transactions has **More**, then **Export to CSV**.
+- One bank showed a connection warning, and the dashboard listed about a hundred transactions still to review. It is not error-free.
+
+Still open: how a brand-new Simplifi membership looks on the day accounts are first linked. Test in the dry run or the pilot.
+
 ## To settle in the Full View trial
+
+Full View is now the free alternative in chapter 04, not the main route.
+
 
 Seen on screen 2026-12-01, before linking: Full View is under Planning, with Net worth and Spending tabs. Fidelity accounts, including joint ones, appear automatically. The link box offers card issuers as well as banks. A terms-of-service prompt from eMoney comes first. A "Download transactions" button exists.
 

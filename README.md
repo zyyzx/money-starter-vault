@@ -36,12 +36,19 @@ The order of steps and the investing approach follow the [Bogleheads](https://ww
 
 No community plugins are needed.
 
+## What it costs
+
+The guide and Obsidian are free. Two paid tools are optional:
+
+- **Claude**, if you want an assistant to lead you through it.
+- **Quicken Simplifi**, a money app that shows all your accounts on one screen, for a few dollars a month. Chapter 04 gives the current price, ways to reduce it, and a free alternative.
+
 ## What's inside
 
 | | |
 |---|---|
 | `Start Here.md` | The order of chapters and the ground rules |
-| `Guide/` | Eleven chapters, six one-page checklists, a glossary and the yearly numbers |
+| `Guide/` | Eleven chapters, seven one-page checklists, a glossary and the yearly numbers |
 | `Money Hub.md` | Your dashboard |
 | `My Money/` | Your own notes. Empty to begin with, and never uploaded anywhere by this guide |
 | `Examples/` | A made-up person's tracker, so you can see a filled-in one |
