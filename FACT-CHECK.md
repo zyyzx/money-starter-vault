@@ -19,6 +19,16 @@ Last full pass: 2026-12-01.
 - **Numbers note:** the extra HSA amount at 55 is taken from Publication 969 for 2025. It is fixed by law, but confirm when the 2026 edition appears.
 - **Numbers note:** the Free File income limit was read from a page that names no tax year. Re-check in January.
 
+- **Chapter 01:** the download addresses (claude.ai/download, obsidian.md) and the names of the controls in the Code tab. Confirm on screen in the dry run.
+- **Chapter 02:** "a freeze does not affect your existing cards or your credit score". Confirm the sentence on the FTC freeze page. Also confirm the authenticator apps named.
+- **The six checklists** (Credit, Insurance, Taxes, Just in case, Big goals, Where to go next) are written as general principles and have not been checked line by line. Items to source: IdentityTheft.gov, the IRS Tax Withholding Estimator, "filing late costs more than paying late", how long to keep returns, direct rollovers, 529 plans, and the five-year rule of thumb for stocks.
+- **Chapters 04 and 05** are not written yet. They wait on the Full View trial.
+
+## Before going public
+
+- Add a `LICENSE` file (CC BY 4.0 proposed) and a license line in the README.
+- Confirm the repository address in chapter 01 matches the public repository.
+
 ## To settle in the Full View trial
 
 - Whether a Fidelity account is strictly required.
