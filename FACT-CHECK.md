@@ -22,7 +22,9 @@ Last full pass: 2026-12-01.
 - **Chapter 01:** the download addresses (claude.ai/download, obsidian.md) and the names of the controls in the Code tab. Confirm on screen in the dry run.
 - **Chapter 02:** "a freeze does not affect your existing cards or your credit score". Confirm the sentence on the FTC freeze page. Also confirm the authenticator apps named.
 - **The six checklists** (Credit, Insurance, Taxes, Just in case, Big goals, Where to go next) are written as general principles and have not been checked line by line. Items to source: IdentityTheft.gov, the IRS Tax Withholding Estimator, "filing late costs more than paying late", how long to keep returns, direct rollovers, 529 plans, and the five-year rule of thumb for stocks.
-- **Chapters 04 and 05** are not written yet. They wait on the Full View trial.
+- **Chapters 04 and 05** are first drafts, written before any outside account was linked in the trial. See the trial list below.
+- **Chapter 04:** how to deposit paper cash into a Cash Management Account, and the exact wording of the two core position choices on the application.
+- **Chapter 05:** "most card and loan companies will move your due date if you ask" is general experience, not sourced.
 
 ## Before going public
 
@@ -31,10 +33,15 @@ Last full pass: 2026-12-01.
 
 ## To settle in the Full View trial
 
+Seen on screen 2026-12-01, before linking: Full View is under Planning, with Net worth and Spending tabs. Fidelity accounts, including joint ones, appear automatically. The link box offers card issuers as well as banks. A terms-of-service prompt from eMoney comes first. A "Download transactions" button exists.
+
+Still open:
+
 - Whether a Fidelity account is strictly required.
-- Whether credit cards and student loans can be linked. Fidelity lists these as planned for the new version.
-- Whether outside accounts link by a bank-authorized connection or by handing over the bank password.
-- Whether transactions can be exported.
+- Whether a linked credit card actually brings in balances and transactions.
+- For each bank: a bank-authorized connection, or handing over the bank password.
+- What "Download transactions" produces, and how far back it goes.
+- How sensible the automatic spending categories are.
 - How much works in the phone app.
 
 ## To settle in the dry run
