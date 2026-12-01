@@ -39,11 +39,12 @@ Late fees and credit card interest are the most avoidable costs there are. If ev
 ### E. Your first spending summary
 
 14. **Get three months of transactions.** In Full View, the **Spending** tab lists them and has a **Download transactions** button. Or download them from each bank and card.
-15. **Sort them into three groups** and fill in a note from the Spending Review template:
-    - **Fixed:** bills you must pay.
+15. **Cross out what is not spending.** A payment from your bank account to your own credit card is not spending. The purchases on the card are. Count one or the other, never both. Also leave out transfers between your own accounts and money moved into investments. Full View's own "spent" total does not always do this, so don't rely on it.
+16. **Sort the rest into three groups** and fill in a note from the Spending Review template:
+    - **Fixed:** bills you must pay, including loan payments.
     - **Flexible:** food, transport, shopping, fun.
     - **Goals:** saving, investing, extra debt payments.
-16. **Pick one change.** The aim is not a strict budget. It is to see where the money goes and to grow the Goals group over time. The simplest method is to pay yourself first: move money to your goals on payday, automatically, and spend what is left.
+17. **Pick one change.** The aim is not a strict budget. It is to see where the money goes and to grow the Goals group over time. The simplest method is to pay yourself first: move money to your goals on payday, automatically, and spend what is left.
 
 ## With Claude
 
@@ -78,6 +79,7 @@ You do:
 - **No cushion.** One failed payment brings a fee and undoes the point.
 - **Never reading a statement again.** Autopay pays whatever is charged, including mistakes. The monthly check covers this.
 - **Keeping a subscription "in case".** You can sign up again in two minutes.
+- **Counting a card payment as spending.** It doubles everything you bought on that card.
 
 ## Done when
 

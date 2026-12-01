@@ -35,14 +35,23 @@ Last full pass: 2026-12-01.
 
 Seen on screen 2026-12-01, before linking: Full View is under Planning, with Net worth and Spending tabs. Fidelity accounts, including joint ones, appear automatically. The link box offers card issuers as well as banks. A terms-of-service prompt from eMoney comes first. A "Download transactions" button exists.
 
+Seen after linking two large banks, 2026-12-01:
+
+- Both linked, labeled "via Direct Web API". Balances were minutes old. Transactions went back to 1 January on the first day.
+- Card balances came in for both banks. Card transactions came in for one bank only. The other bank's accounts were absent from the Spending tab's account list.
+- Three of nine outside accounts arrived with the wrong type (a credit card and two zero-balance accounts labeled as investments). Several had unhelpful names.
+- Spending categories were right for everyday card purchases and wrong for payments: a payment to the person's own card was counted as spending and made up most of the "spent" total.
+- One brokerage asked for a token and a query ID instead of a sign-in, and could not be linked the ordinary way.
+
 Still open:
 
 - Whether a Fidelity account is strictly required.
-- Whether a linked credit card actually brings in balances and transactions.
-- For each bank: a bank-authorized connection, or handing over the bank password.
-- What "Download transactions" produces, and how far back it goes.
-- How sensible the automatic spending categories are.
+- Whether the sign-in for the two banks happened on the bank's own page. The "Direct Web API" label suggests so. Chapter 04 says large banks "usually" connect this way.
+- Whether the missing bank's transactions appear in Spending after a day or two.
+- What "Download transactions" produces.
+- Whether fixing an account's type moves the totals as expected, and how hiding an account works.
 - How much works in the phone app.
+- A test with a small bank or credit union, which may link differently.
 
 ## To settle in the dry run
 

@@ -58,6 +58,13 @@ Do not copy a web address from a bank site into a note. Some contain account ide
 - Link notes with double square brackets: `paid_from: "[[Account - Fidelity Cash Management 2207]]"`.
 - Statements or exports they download for a spending review go in `My Money/Exports/`. When the review note is written, ask whether to delete them. They hold full transaction history and are not needed afterward.
 
+## Doing a spending review
+
+- Work from the transaction files the person downloads, not from a "total spent" figure on any website. Those totals often count things that are not spending.
+- Leave out payments to the person's own credit cards, transfers between their own accounts, and money moved into savings or investments. Count the purchases made on a card, not the payment to the card.
+- Loan payments, rent and insurance are fixed bills. Money sent to a person through a payment app is unknown until they tell you what it was for. Ask.
+- Show them the list of what you left out before you give any totals.
+
 ## Updating the guide
 
 When they say "update the guide":
