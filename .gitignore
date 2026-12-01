@@ -1,0 +1,21 @@
+# Your own notes never leave your computer through git.
+My Money/*
+!My Money/.gitkeep
+
+# Obsidian per-device files
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/appearance.json
+.obsidian/graph.json
+.obsidian/hotkeys.json
+.trash/
+
+# Claude per-device files
+.claude/settings.local.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

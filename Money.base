@@ -1,0 +1,199 @@
+filters:
+  and:
+    - file.inFolder("My Money")
+    - file.ext == "md"
+formulas:
+  yearly_cost: 'if(amount, if(cadence == "monthly", amount * 12, if(cadence == "quarterly", amount * 4, if(cadence == "weekly", amount * 52, amount))), 0)'
+  progress_pct: 'if(target && saved, (saved / target * 100).round(0), 0)'
+  still_to_go: 'if(target, target - if(saved, saved, 0), 0)'
+properties:
+  file.name:
+    displayName: Item
+  formula.yearly_cost:
+    displayName: Cost per year
+  formula.progress_pct:
+    displayName: "% there"
+  formula.still_to_go:
+    displayName: Still to go
+  last4:
+    displayName: Last 4
+  apr:
+    displayName: Interest rate %
+  in_full_view:
+    displayName: In Full View
+  beneficiary_set:
+    displayName: Beneficiary named
+  two_step:
+    displayName: Two-step sign-in
+  unconfirmed:
+    displayName: Still to find out
+views:
+  - type: table
+    name: Accounts
+    filters:
+      and:
+        - type == "account"
+        - account_status != "closed"
+    order:
+      - file.name
+      - institution
+      - kind
+      - last4
+      - purpose
+      - monthly_fee
+      - autopay
+      - two_step
+      - beneficiary_set
+      - in_full_view
+    sort:
+      - property: kind
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    summaries:
+      monthly_fee: Sum
+  - type: table
+    name: Debts by interest rate
+    filters:
+      and:
+        - type == "account"
+        - account_status != "closed"
+        - or:
+            - kind == "credit-card"
+            - kind == "loan"
+    order:
+      - file.name
+      - institution
+      - apr
+      - balance
+      - as_of
+      - minimum_payment
+      - due_day
+      - autopay
+    sort:
+      - property: apr
+        direction: DESC
+    summaries:
+      balance: Sum
+      minimum_payment: Sum
+  - type: table
+    name: Autopay gaps
+    filters:
+      and:
+        - type == "account"
+        - account_status != "closed"
+        - or:
+            - kind == "credit-card"
+            - kind == "loan"
+        - autopay != "full"
+    order:
+      - file.name
+      - institution
+      - autopay
+      - paid_from
+      - due_day
+    sort:
+      - property: due_day
+        direction: ASC
+  - type: table
+    name: Not yet in Full View
+    filters:
+      and:
+        - type == "account"
+        - account_status != "closed"
+        - in_full_view != true
+    order:
+      - file.name
+      - institution
+      - kind
+      - in_full_view
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Bills by due day
+    filters:
+      and:
+        - type == "bill"
+        - keep != "cancelled"
+    order:
+      - file.name
+      - amount
+      - cadence
+      - formula.yearly_cost
+      - due_day
+      - paid_from
+      - autopay
+      - keep
+    sort:
+      - property: due_day
+        direction: ASC
+    summaries:
+      formula.yearly_cost: Sum
+  - type: table
+    name: Subscriptions to review
+    filters:
+      and:
+        - type == "bill"
+        - keep == "review"
+    order:
+      - file.name
+      - amount
+      - cadence
+      - formula.yearly_cost
+      - paid_from
+    sort:
+      - property: amount
+        direction: DESC
+    summaries:
+      formula.yearly_cost: Sum
+  - type: table
+    name: Goals
+    filters:
+      and:
+        - type == "goal"
+    order:
+      - file.name
+      - target
+      - saved
+      - formula.progress_pct
+      - formula.still_to_go
+      - by_date
+      - held_in
+      - goal_status
+    sort:
+      - property: by_date
+        direction: ASC
+  - type: table
+    name: Policies by renewal
+    filters:
+      and:
+        - type == "policy"
+        - policy_status != "ended"
+    order:
+      - file.name
+      - kind
+      - insurer
+      - covers
+      - premium
+      - premium_cadence
+      - deductible
+      - renews
+      - through
+    sort:
+      - property: renews
+        direction: ASC
+  - type: table
+    name: Needs data
+    filters:
+      and:
+        - "!unconfirmed.isEmpty()"
+    order:
+      - file.name
+      - type
+      - unconfirmed
+    sort:
+      - property: type
+        direction: ASC
+      - property: file.name
+        direction: ASC
