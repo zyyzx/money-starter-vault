@@ -61,13 +61,18 @@ Seen after linking two large banks, 2026-12-01:
 - Spending categories were right for everyday card purchases and wrong for payments: a payment to the person's own card was counted as spending and made up most of the "spent" total.
 - One brokerage asked for a token and a query ID instead of a sign-in, and could not be linked the ordinary way.
 
+Seen after fixing, 2026-12-01:
+
+- Changing a mistyped card to "Loan - Credit Card" moved it from assets to credit cards and flipped its sign correctly. Net worth did not change, because the mistyped card had been carried as a negative asset.
+- Hiding is done from the **Hidden accounts** link at the foot of the Net worth page: tick the account, then Save. Net worth fell by exactly that account's balance. The history chart was rebuilt without the hidden account.
+- Simplifi's transfer feature: Quicken gives no reason for limiting it to older memberships. Its community thread calls it Early Access with a staged rollout, and the thread is closed.
+
 Still open:
 
 - Whether a Fidelity account is strictly required.
 - Whether the sign-in for the two banks happened on the bank's own page. The "Direct Web API" label suggests so. Chapter 04 says large banks "usually" connect this way.
 - Whether the missing bank's transactions appear in Spending after a day or two.
 - What "Download transactions" produces.
-- Whether fixing an account's type moves the totals as expected, and how hiding an account works.
 - How much works in the phone app.
 - A test with a small bank or credit union, which may link differently.
 

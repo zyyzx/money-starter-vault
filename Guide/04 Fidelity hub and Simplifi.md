@@ -82,7 +82,7 @@ Full View is a free screen at Fidelity that links outside accounts and adds up y
 2. **Link an outside account.** Choose **Edit/Link Accounts**, then search for your bank. The first time, you are asked to agree to terms of service. Full View is run by eMoney Advisor, a Fidelity affiliate, under its own terms and privacy policy. Read them and decide.
 3. **Skip anything that asks for a "token" or an "ID" you have never heard of.** Some investment companies cannot be linked with a normal sign-in. Track those by hand.
 4. **Check what came in,** under **Edit/Link Accounts**, then the **Edit accounts** tab. In testing, about one account in three needed fixing: credit cards arrived labeled as investments, several cards were all called "CREDIT CARD", and closed accounts appeared. Use the pencil next to an account to correct its type.
-5. **Hide anything that is not yours.** A joint or family account at Fidelity is counted automatically.
+5. **Hide anything that is not yours.** A joint or family account at Fidelity is counted automatically. At the foot of the Net worth page choose **Hidden accounts**, tick the account, then **Save**.
 6. **Use it for balances, not for a spending total.** In testing, a payment from a bank account to the person's own credit card was counted as spending, which made the total several times too large, and one bank's cards did not appear in the Spending tab at all.
 
 Both tools only show information fetched from each bank, and it can be a day or two behind. Your statements are the record.
