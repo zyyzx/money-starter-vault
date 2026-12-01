@@ -1,0 +1,40 @@
+# Fact-check log
+
+Open items to settle before the guide goes public. Remove a line when it is confirmed against a primary source and the chapter is updated.
+
+Last full pass: 2026-12-01.
+
+## Could not be opened live
+
+- **Bogleheads wiki links (every chapter).** The site sits behind a bot check, so the pages were read from archived copies (snapshots from 2025-08-04 and 2026-01-03). Open each link once in a normal browser and confirm it loads.
+- **studentaid.gov** timed out. Chapter 07 says refinancing a federal student loan with a private lender gives up federal protections. Confirm on studentaid.gov and link the exact page.
+- **Fidelity fund pages** are script-rendered and would not load. Fees in chapter 10 come from SEC-filed prospectuses and a Fidelity quarterly PDF. Confirm each ticker and fee on its fidelity.com fund page.
+
+## Stated without a confirmed source
+
+- **Chapter 09:** the tax break on a traditional IRA shrinks above a certain income if you have a workplace plan. Find the IRS page and link it.
+- **Chapter 09:** the deadline for contributing for a given year is deliberately left out. The IRS limits page did not state it. Add it once sourced.
+- **Chapter 07:** the two payoff orders (highest rate first, smallest balance first). No CFPB page on this was found. Add a source or keep it as plain arithmetic.
+- **Chapters 09 and 10:** the on-screen steps for opening an IRA and buying a fund at Fidelity are described in general terms. Replace with the exact steps seen in the dry run.
+- **Numbers note:** the extra HSA amount at 55 is taken from Publication 969 for 2025. It is fixed by law, but confirm when the 2026 edition appears.
+- **Numbers note:** the Free File income limit was read from a page that names no tax year. Re-check in January.
+
+## To settle in the Full View trial
+
+- Whether a Fidelity account is strictly required.
+- Whether credit cards and student loans can be linked. Fidelity lists these as planned for the new version.
+- Whether outside accounts link by a bank-authorized connection or by handing over the bank password.
+- Whether transactions can be exported.
+- How much works in the phone app.
+
+## To settle in the dry run
+
+- Whether Git must be installed separately on Windows for the Claude desktop app's Code tab.
+- How the Chrome extension connects to the desktop app. The documentation describes this only for the command-line version.
+- Minimum Windows and macOS versions for the desktop app.
+- Whether a `CLAUDE.md` at the folder root is read automatically in the desktop app.
+
+## Noted, no action needed
+
+- **Wiki license.** Page footers say Creative Commons Attribution-ShareAlike 4.0. An older copyrights page says GNU Free Documentation License. This guide copies no wiki text, so neither binds it.
+- **IRS Direct File.** Its pages now return "not found" and current IRS filing pages do not list it. The Taxes checklist should not mention it.
