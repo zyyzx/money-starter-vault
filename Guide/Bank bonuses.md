@@ -3,7 +3,7 @@ last_checked: 2026-12-01
 ---
 # Bank bonuses
 
-A one-page checklist, and entirely optional. Banks pay cash to win new customers: open an account, do what the offer asks, and the bonus arrives a few months later. One bonus can more than pay for a year of [[04 Fidelity hub and Simplifi|Simplifi]].
+A one-page checklist, and entirely optional. Banks pay cash to win new customers: open an account, do what the offer asks, and the bonus arrives a few months later. One bonus can more than pay for a year of [[02 See everything in one place|Simplifi]].
 
 It is extra, not a foundation. Do it only after [[05 Bills on autopilot]] is finished, so that nothing here can make a bill bounce. If you are clearing card debt ([[07 High-interest debt]]), that comes first and is worth far more.
 
@@ -18,7 +18,7 @@ This page covers bank accounts only. Opening credit cards for their bonuses is a
   - The monthly fee, and what avoids it.
   - How long the account must stay open. Closing early can cost you the bonus or a fee.
 - [ ] **Check you qualify.** Most offers are for people who have not had an account at that bank recently.
-- [ ] **Check whether the bank looks at your credit report.** The terms say. If it does, your freeze ([[02 Lock it down]]) has to be lifted for that bureau first.
+- [ ] **Check whether the bank looks at your credit report.** The terms say. If it does and you have frozen your credit ([[12 Lock it down]]), the freeze has to be lifted for that bureau first.
 - [ ] **Work out whether you can meet it with money you already have.** A bonus that asks you to park your emergency fund for three months costs you nothing. One that asks for more than you have is not for you.
 
 ## Doing it

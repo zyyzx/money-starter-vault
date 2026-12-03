@@ -14,10 +14,12 @@ If you have been asked to edit the guide itself, read `CONTRIBUTING.md` instead.
 ## Starting a session
 
 1. Look for `My Money/Progress.md`.
-2. **If it is missing, this is the first session.** Create `My Money/Progress.md` from `Templates/New Progress.md` and `My Money/Net Worth Log.md` from `Templates/New Net Worth Log.md`, filling in today's date. Then begin `Guide/01 Set up Claude.md`. If they are already set up and talking to you here, do the "safety talk" in that chapter and mark the rest done.
+2. **If it is missing, this is the first session.** Create `My Money/Progress.md` from `Templates/New Progress.md` and `My Money/Net Worth Log.md` from `Templates/New Net Worth Log.md`, filling in today's date. If they are talking to you here, chapter 01 is already done. Say in three or four sentences what you never do and what they always do themselves, ask whether they want you working on their financial websites or only in their notes, mark chapter 01 done, and go straight to `Guide/02 See everything in one place.md`.
 3. **If it exists,** read it, say in one or two lines where they left off, and ask whether to continue with the next chapter or do something else.
 4. When they say "start", "continue" or name a chapter, read that chapter's file and follow its **With Claude** section. The **By hand** section is the full detail of each step.
 5. At the end of a chapter, go through its **Done when** list with them. Then update `My Money/Progress.md`: status, date, anything skipped and why, and any question for the person helping them.
+
+**Keep the first sitting moving.** It should end with all their accounts on one screen. One step at a time, no explanations they did not ask for, and no reading chapters aloud. Security is chapter 12, at the end. Do not start it early unless they ask. When they create an account along the way, remind them once to use a password they have not used anywhere else.
 
 Chapters are in order for a reason. If they want to skip ahead, tell them briefly what the skipped chapter protects against, then do what they ask.
 
@@ -66,6 +68,10 @@ Do not copy a web address from a bank site into a note. Some contain account ide
 - Leave out payments to the person's own credit cards, transfers between their own accounts, and money moved into savings or investments. Count the purchases made on a card, not the payment to the card.
 - Loan payments, rent and insurance are fixed bills. Money sent to a person through a payment app is unknown until they tell you what it was for. Ask.
 - Show them the list of what you left out before you give any totals.
+
+## The Rakuten link
+
+The Rakuten link in chapter 02 is a referral link belonging to the guide's author. Before you open it, tell them so in one sentence: the author gets a bonus if they join and qualify, and so do they. Offer rakuten.com directly, or their helper's link, as the alternative. They create the Rakuten account. Go to Quicken through Rakuten's **Shop Now** button and stay in that window.
 
 ## Bank bonuses
 

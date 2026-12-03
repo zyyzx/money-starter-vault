@@ -27,7 +27,7 @@ Rules for anyone editing the guide, including an AI assistant asked to help main
 
 ## No conflicts of interest
 
-- No affiliate or referral links. No paid mentions.
+- One referral link only: the author's Rakuten link in chapter 02, labeled as a referral link where it appears. No other affiliate or referral links, and no paid mentions.
 - Name at least one alternative wherever a product is named, including a free one where it exists.
 
 ## Keep it working without add-ons

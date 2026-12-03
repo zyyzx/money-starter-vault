@@ -10,7 +10,7 @@ A one-page checklist. Your credit history decides whether you can rent a home or
 - [ ] **Read your three credit reports.** They are free every week at AnnualCreditReport.com. Check that every account is yours and every "late payment" is real.
 - [ ] **Dispute anything wrong** with the bureau that shows it. Each bureau has a dispute page.
 - [ ] **If you see an account you never opened,** treat it as identity theft. The FTC's site, IdentityTheft.gov, gives a step-by-step recovery plan.
-- [ ] **Keep your credit frozen** ([[02 Lock it down]]). Lift it only when you apply for something.
+- [ ] **Freeze your credit and keep it frozen** ([[12 Lock it down]]). Lift it only when you apply for something.
 - [ ] **Every card is on full autopay** ([[05 Bills on autopilot]]). Paying on time, every time, matters most.
 - [ ] **Use a small part of each card's limit.** A card that is nearly full each month counts against you, even if you pay it off.
 - [ ] **Keep your oldest card open** if it has no yearly fee. A long history helps.

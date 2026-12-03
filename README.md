@@ -8,12 +8,12 @@ This is general education, not advice. Read the [disclaimer](DISCLAIMER.md).
 
 ## What you end up with
 
-- Every account locked down, with a password manager, two-step sign-in and a credit freeze.
-- One list of everything you own and owe.
+- Every account on one screen, and one list of everything you own and owe.
 - Bills that pay themselves.
 - An emergency fund, and a plan for expensive debt.
 - Retirement money going into one low-cost index fund every month.
 - A fifteen-minute monthly check that keeps it all running.
+- Every account locked down, with a password manager, two-step sign-in and a credit freeze.
 
 The order of steps and the investing approach follow the [Bogleheads](https://www.bogleheads.org/wiki/Getting_started).
 
@@ -41,14 +41,14 @@ No community plugins are needed.
 The guide and Obsidian are free. Two paid tools are optional:
 
 - **Claude**, if you want an assistant to lead you through it.
-- **Quicken Simplifi**, a money app that shows all your accounts on one screen, for a few dollars a month. Chapter 04 gives the current price, ways to reduce it, and a free alternative.
+- **Quicken Simplifi**, a money app that shows all your accounts on one screen, for a few dollars a month. Chapter 02 gives the current price, a way to get cash back on it, and a free alternative.
 
 ## What's inside
 
 | | |
 |---|---|
 | `Start Here.md` | The order of chapters and the ground rules |
-| `Guide/` | Eleven chapters, seven one-page checklists, a glossary and the yearly numbers |
+| `Guide/` | Twelve chapters, seven one-page checklists, a glossary and the yearly numbers |
 | `Money Hub.md` | Your dashboard |
 | `My Money/` | Your own notes. Empty to begin with, and never uploaded anywhere by this guide |
 | `Examples/` | A made-up person's tracker, so you can see a filled-in one |
@@ -67,4 +67,4 @@ Your notes stay on your computer, in `My Money/`. That folder is excluded from g
 
 Rules and fees change. Every chapter lists its sources and the date they were last checked. If you find something out of date, please open an issue. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-No one is paid for any product mentioned here, and there are no referral links.
+No company pays to be mentioned here. There is one referral link: the Rakuten link in chapter 02 is the author's, and it says so where it appears. If you join Rakuten through it and qualify, the author gets a bonus and so do you. You can go to rakuten.com directly instead.

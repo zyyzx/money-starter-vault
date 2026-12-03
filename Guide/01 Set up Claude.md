@@ -1,6 +1,6 @@
 ---
 chapter: 1
-last_checked: 2026-12-01
+last_checked: 2026-12-03
 ---
 # 01 Set up Claude
 
@@ -24,28 +24,28 @@ This guide still uses Claude on those sites, during setup, with limits meant to 
 - You click the final button on every payment, transfer, autopay, purchase and application.
 - You watch the screen while Claude works. If anything looks wrong, close the browser tab.
 
-If you are not comfortable with that, don't install the browser extension in step 5. Claude can still lead you through every chapter and write your notes. You read the numbers off the screen and tell it.
+If you are not comfortable with that, don't install the browser extension in step 4. Claude can still lead you through every chapter and write your notes. You read the numbers off the screen and tell it.
 
 ## By hand
 
-There is no by-hand version of this chapter. Go to [[02 Lock it down]].
+There is no by-hand version of this chapter. Go to [[02 See everything in one place]].
 
 ## Setting up
 
-You need a computer (Windows or Mac), the Google Chrome browser, and about thirty minutes.
+You need a computer (Windows or Mac), the Google Chrome browser, and about fifteen minutes.
 
 1. **Create a Claude account and choose a paid plan.** Go to claude.ai and sign up. The desktop app's Code tab and the browser extension both need a paid plan. When last checked, the least expensive plan that includes both was Pro, at $20 a month. You can cancel after you finish the guide. Every chapter also works by hand.
 2. **Install the Claude desktop app.** Download it from claude.ai/download, install it and sign in.
-3. **Install Obsidian.** It is the free app that displays this guide and your tracker. Download it from obsidian.md.
-4. **Get the guide onto your computer.** Pick a place that is backed up automatically: your iCloud Drive folder on a Mac, or your OneDrive folder on Windows.
+3. **Get the guide onto your computer.** Pick a place that is backed up automatically: your iCloud Drive folder on a Mac, or your OneDrive folder on Windows.
    - In the Claude app, open the **Code** tab.
    - Under the message box, choose **Local**, then use the folder control next to it and choose **Open folder…**. Select your iCloud Drive or OneDrive folder.
    - Type: *Download the guide from https://github.com/zyyzx/money-starter-vault into a new folder here called Money.* Approve the steps Claude asks about.
    - If you were sent a ZIP file instead, unzip it into that folder and skip the download.
    - Now use **Open folder…** again and select the new `Money` folder. From now on, always open this folder.
-5. **Install the browser extension.** In Chrome, open the Chrome Web Store, search for "Claude" by Anthropic, and add it. Sign in with the same account. Skip this step if you decided against it above.
-6. **Open the guide in Obsidian.** Start Obsidian, choose **Open folder as vault**, and select the `Money` folder. Open the note called Start Here.
-7. **Say hello.** In the Claude app, with the `Money` folder open, type `start`.
+4. **Install the browser extension.** In Chrome, open the Chrome Web Store, search for "Claude" by Anthropic, and add it. Sign in with the same account. Skip this step if you decided against it above.
+5. **Say hello.** In the Claude app, with the `Money` folder open, type `start`.
+
+Obsidian, the app that displays your tracker, is installed in [[03 Know where you stand]], when there is something to look at.
 
 ### How Claude asks permission
 
@@ -53,11 +53,11 @@ Claude asks before it changes a file or runs a command, and the browser extensio
 
 ## With Claude
 
-Once step 7 works, Claude takes over. It will:
+Once step 5 works, Claude takes over. It will:
 
 - Create your `Progress` and `Net Worth Log` notes in `My Money`.
-- Go through the safety talk: what it will never do, what you always do yourself, and the two cautions above.
-- Check that Obsidian shows the guide and that the browser extension is connected, if you installed it.
+- Say in a few sentences what it will never do and what you always do yourself.
+- Check that the browser extension is connected, if you installed it, and go straight on to chapter 02.
 
 You do:
 - Tell Claude whether you want it to work on your financial websites or only in your notes. You can change your mind at any time.
@@ -76,7 +76,7 @@ You do:
 ## Done when
 
 - [ ] The Claude desktop app is installed and you are signed in on a paid plan.
-- [ ] The `Money` folder is in a backed-up place and open in both Claude and Obsidian.
+- [ ] The `Money` folder is in a backed-up place and open in Claude.
 - [ ] You have read the two cautions and decided whether to use the browser extension.
 - [ ] Typing `start` gets a reply that mentions this guide.
 

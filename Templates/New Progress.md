@@ -9,9 +9,9 @@ Claude keeps this note up to date. You can edit it too.
 | # | Chapter | Status | Date | Notes |
 |---|---|---|---|---|
 | 01 | Set up Claude | not started | | |
-| 02 | Lock it down | not started | | |
+| 02 | See everything in one place | not started | | |
 | 03 | Know where you stand | not started | | |
-| 04 | Fidelity hub and Simplifi | not started | | |
+| 04 | Fidelity hub | not started | | |
 | 05 | Bills on autopilot | not started | | |
 | 06 | Emergency fund | not started | | |
 | 07 | High-interest debt | not started | | |
@@ -19,6 +19,7 @@ Claude keeps this note up to date. You can edit it too.
 | 09 | IRA | not started | | |
 | 10 | What to buy | not started | | |
 | 11 | The monthly check | not started | | |
+| 12 | Lock it down | not started | | |
 
 Status is one of: not started, in progress, done, skipped.
 
