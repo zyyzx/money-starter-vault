@@ -48,7 +48,7 @@ The guide and Obsidian are free. Two paid tools are optional:
 | | |
 |---|---|
 | `Start Here.md` | The order of chapters and the ground rules |
-| `Guide/` | Twelve chapters, seven one-page checklists, a glossary and the yearly numbers |
+| `Guide/` | Twelve chapters, eight one-page checklists, a glossary, the yearly numbers and two dated lists of bank and card bonus offers |
 | `Money Hub.md` | Your dashboard |
 | `My Money/` | Your own notes. Empty to begin with, and never uploaded anywhere by this guide |
 | `Examples/` | A made-up person's tracker, so you can see a filled-in one |

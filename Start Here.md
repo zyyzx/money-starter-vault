@@ -41,9 +41,9 @@ You start by seeing everything you have. After that, the order follows the Bogle
 
 12. [[12 Lock it down]]. A password manager, two-step sign-in and a credit freeze. It comes last so that you see results first. Don't skip it.
 
-**One-page checklists**, for when you get to them: [[Credit]], [[Insurance]], [[Taxes]], [[Just in case]], [[Big goals]], [[Bank bonuses]], [[Where to go next]].
+**One-page checklists**, for when you get to them: [[Credit]], [[Insurance]], [[Taxes]], [[Just in case]], [[Big goals]], [[Bank bonuses]], [[Card bonuses]], [[Where to go next]].
 
-**Reference**: [[Glossary]], [[Numbers that change every year]].
+**Reference**: [[Glossary]], [[Numbers that change every year]], and two dated lists of offers, [[Bank bonus offers]] and [[Card bonus offers]].
 
 ## Three rules that apply everywhere
 
