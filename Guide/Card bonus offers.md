@@ -5,7 +5,7 @@ last_checked: 2026-12-18
 
 A dated list, not a live one. These 29 offers were read on 17 and 18 December 2026, nearly all from the banks' own pages. Banks change them often, and some banks show different people different numbers. **The bank's own page, on the day you apply, is the only version that counts.**
 
-This page goes with [[Card bonuses]], which has the checklist and the rules. Read that first. If you carry a balance on any card, none of this is for you yet. [[07 High-interest debt]] comes first.
+This page goes with [[Card bonuses]], which has the checklist and the rules. Read that first. [[Bonus charts]] shows the same offers as charts. If you carry a balance on any card, none of this is for you yet. [[07 High-interest debt]] comes first.
 
 Cards are named so the numbers are concrete. Naming one is not a recommendation, and no bank pays to be listed. There are no referral links on this page.
 

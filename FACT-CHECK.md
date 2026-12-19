@@ -63,6 +63,13 @@ Bank bonus offers:
 - **Business checking.** Whether each bank opens an account online for someone working for themselves was not checked.
 - **Interest rates** shown for the savings offers (3.35% to 4.5%) change without notice.
 
+Bonus charts (added 2026-12-19):
+
+- **Redraw or remove with the lists.** The images in `Guide/charts/` were drawn by a script from the same figures as the two offer lists. The script and the figures are kept outside this repo. When a list is re-read, redraw its charts. If a list is taken down, take its charts down too.
+- **The 4% savings line** on the personal balance chart is an example rate, not a sourced one.
+- **The sets of cards and accounts** are the best totals by arithmetic. They apply three rules only: at most five in a set, one level of each offer, and never both no-fee Chase Ink cards. They do not check whether one person would be approved for all of them.
+- **How they were checked.** Each chart was looked at in a Chromium browser, in light and dark. Label widths are estimated, so labels may sit slightly differently with other fonts. They were not opened in Obsidian before publishing.
+
 ## Before going public
 
 - Add a `LICENSE` file (CC BY 4.0 proposed) and a license line in the README.

@@ -5,7 +5,7 @@ last_checked: 2026-12-19
 
 A dated list, not a live one. These 31 offers were read from each bank's own page on 18 December 2026. Banks change them every few weeks, so an offer here may have ended or changed. **The bank's own page is the only version that counts.** Read it before you open anything.
 
-This page goes with [[Bank bonuses]], which has the checklist. Do that page's "Before you open anything" steps for any offer you pick from here.
+This page goes with [[Bank bonuses]], which has the checklist. Do that page's "Before you open anything" steps for any offer you pick from here. [[Bonus charts]] shows the same offers as charts.
 
 Banks are named so the numbers are concrete. Naming one is not a recommendation, and no bank pays to be listed. Offers that need $100,000 or more, or a referral code from an existing customer, are left out.
 
