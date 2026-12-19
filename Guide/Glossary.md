@@ -24,6 +24,8 @@ Plain meanings for the terms this guide uses.
 
 **Direct deposit**: Your pay sent straight into your account by your employer.
 
+**Efficient frontier**: Out of a list of offers, the ones no other offer beats: none pays a higher return on at least as much money. On a chart they are joined by a line.
+
 **Emergency fund**: Cash kept aside for surprises such as a repair, a medical bill or a gap in pay.
 
 **Employer match**: Money your employer adds to your retirement account when you contribute.

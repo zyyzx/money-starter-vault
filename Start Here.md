@@ -43,7 +43,7 @@ You start by seeing everything you have. After that, the order follows the Bogle
 
 **One-page checklists**, for when you get to them: [[Credit]], [[Insurance]], [[Taxes]], [[Just in case]], [[Big goals]], [[Bank bonuses]], [[Card bonuses]], [[Where to go next]].
 
-**Reference**: [[Glossary]], [[Numbers that change every year]], and two dated lists of offers, [[Bank bonus offers]] and [[Card bonus offers]].
+**Reference**: [[Glossary]], [[Numbers that change every year]], and two dated lists of offers, [[Bank bonus offers]] and [[Card bonus offers]], with [[Bonus charts]] of both.
 
 ## Three rules that apply everywhere
 
