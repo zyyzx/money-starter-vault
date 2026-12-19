@@ -43,7 +43,7 @@ Notes with something still to find out:
 
 ![[Money.base#Policies by renewal]]
 
-Bank bonuses you are working on:
+Bonuses you are working on, from a bank or a card:
 
 ![[Money.base#Bonuses in progress]]
 

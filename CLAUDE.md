@@ -76,8 +76,18 @@ The Rakuten link in chapter 02 is a referral link belonging to the guide's autho
 ## Bank bonuses
 
 - Only when they ask, and only after chapter 05 is done. `Guide/Bank bonuses.md` has the checklist.
-- Read the offer's terms with them and fill in the bonus fields on the account note. Put what you could not find in `unconfirmed`.
+- `Guide/Bank bonus offers.md` is a dated list. Never quote it as the current offer. Read the offer's terms on the bank's own page with them and fill in the bonus fields on the account note. Put what you could not find in `unconfirmed`.
 - Do not pick or recommend an offer. Opening the account, moving money and closing it are theirs.
+- A transfer from their hub is not a direct deposit unless the offer's terms say so. Tell them what the terms say. Never suggest describing a transfer as pay.
+
+## Card bonuses
+
+- Only when they ask, and only after chapters 05, 06 and 07 are done: every card on full autopay, an emergency fund, and no card balance carried from month to month. If any of those is missing, say so and stop. `Guide/Card bonuses.md` has the checklist.
+- `Guide/Card bonus offers.md` is a dated list. Never quote it as the current offer. Read the offer on the bank's own page with them.
+- Work out what an offer is worth at 1¢ a point first. Use a higher value only if they name the trip they would use the points for, and say that it is an estimate.
+- Do not pick or recommend a card. Applying is theirs, and so is closing a card.
+- A business card is only for someone with a business or self-employment income of their own. Never suggest describing one that does not exist.
+- Make the account note, fill in the bonus fields and name the three dates for their calendar: the spending deadline, when the bonus should arrive, and a month before the first anniversary.
 
 ## Updating the guide
 

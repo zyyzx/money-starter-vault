@@ -27,9 +27,41 @@ Last full pass: 2026-12-01. Chapters reordered 2026-12-03: Simplifi is chapter 0
 - **Chapter 02, referral link.** The chapter carries the author's Rakuten referral link, labeled as one. Read on 2026-12-03: the new-member bonus needs "qualifying orders totaling a minimum of $50 within 90 days", and the page did not state the bonus amount. Simplifi's first-year price (about $48) may fall short of $50. Rakuten's referral terms (section 7) bar posting a link "on any page that is not owned and controlled by you". This repository is the author's own, but confirm Rakuten accepts a public repository before promoting the guide widely.
 - **Chapter 02, Simplifi screens.** The sign-up and add-account steps are written in general terms. Only an account already in use was seen. Replace with the exact steps from the dry run, and confirm two-step sign-in is offered.
 - **Chapter 02, Simplifi transfers.** The help page says account-to-account transfers need a membership created before 1 January 2026 and are web only. Re-check. If it opens to new members, the chapter still tells readers to start transfers themselves.
-- **Bank bonuses page.** Written as general principles, like the other checklists. To source: that a transfer often does not count as a direct deposit, that most offers exclude recent customers, that most banks do not check credit for a deposit account, and the tax treatment. Publication 550 was read through a summary only. Read the "Gift for opening account" and "Interest not reported on Form 1099-INT" passages directly and confirm they cover cash bonuses.
+- **Bank bonuses page.** Revised 2026-12-19. Sourced since then: the companies that keep bank account histories (CFPB page, read 2026-12-19), and that transfers count at some banks and not others (the offers read on 2026-12-18 and Doctor of Credit's list). Still to source: that most banks do not check credit for a deposit account, and the tax treatment. Publication 550 was read through a summary only. Read the "Gift for opening account" and "Interest not reported on Form 1099-INT" passages directly and confirm they cover cash bonuses.
 - **Chapter 04:** how to deposit paper cash into a Cash Management Account, and the exact wording of the two core position choices on the application.
 - **Chapter 05:** "most card and loan companies will move your due date if you ask" is general experience, not sourced.
+
+## Bonus pages (added 2026-12-19)
+
+Card bonuses, Bank bonus offers and Card bonus offers were added on 2026-12-19, and Bank bonuses was revised. The guide had left card bonuses out until then.
+
+Both offer lists:
+
+- **They go stale fast.** Several offers end between late December 2026 and January 2027. Re-read every offer on the bank's page, or take the list down, by the end of January 2027.
+- **The address of each offer page was not recorded.** The bank offers were read from the banks' own pages on 2026-12-18 and the card offers on 2026-12-17 and 18, but the notes cite the pages only in general. Add a link per offer at the next check.
+
+Card bonus offers:
+
+- **Amex Gold.** The 100,000-point figure is from whichcreditcardshouldiget.com. Amex's own page showed the fee and the credits but not the public offer.
+- **Statement credits.** The lists for the eight cards added on 2026-12-18 were read on their banks' pages that day. The others were gathered earlier in December 2026 and not read again. The share counted as likely used is judgment.
+- **Point values.** The fair values (1.3¢ to 1.7¢) are a reading of travel sites that disagree. The business-class column rests on one example, a round trip to Japan, whose award price and cash fare were read in December 2026 without recording the pages. Source both or drop the column.
+- **Worth at 1¢.** "About what points fetch as gift cards or as travel booked through the bank" is not sourced, and some airline and hotel points cannot be cashed that way.
+- **Order rules.** That Amex will not pay the Gold's bonus after the Platinum, and Capital One the Venture's after the Venture X, comes from whichcreditcardshouldiget.com. Confirm each in the card's own offer terms.
+- **Business cards on personal credit reports.** Capital One's cards are confirmed on Capital One's page (read 2026-12-18). The other banks come from a Doctor of Credit page first written in 2016 and updated since, built on reader reports.
+- **Atmos Rewards Business fee.** Shown as $195. One comparison site showed $70 from an older reading.
+
+Card bonuses:
+
+- **Chase 5/24.** Chase does not publish it. The source is a Doctor of Credit page dated 2019 and titled as updated for 2020.
+- **Business cards.** "Working for yourself counts" and "you are personally responsible for the debt" are not sourced to a bank's terms.
+- **Switching a card to one with no fee** before the second yearly fee is general experience, not sourced.
+- **Tax on card bonuses** is not covered. Find an IRS source before adding it.
+
+Bank bonus offers:
+
+- **Hub transfers.** The counts of reader reports were made on 2026-12-19 from Doctor of Credit's list. The reports are undated comments, and the banks are grouped in broad bands for that reason. Only Citi's and Truist's own terms were seen to accept any transfer.
+- **Business checking.** Whether each bank opens an account online for someone working for themselves was not checked.
+- **Interest rates** shown for the savings offers (3.35% to 4.5%) change without notice.
 
 ## Before going public
 
